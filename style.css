@@ -23,6 +23,7 @@ html{
 body{
     background: rgb(253, 251, 251);
     padding-left: 30rem;
+    min-height: fit-content;
 }
 
 section{
@@ -132,7 +133,7 @@ header .navbar a:hover{
 }
 
 .home .content h3{
-    font-size: 4.5rem;
+    font-size: 9.5rem;
     color:#111;
     text-transform: uppercase;
 }
@@ -152,6 +153,14 @@ header .navbar a:hover{
     font-size: 1.7rem;
     color:#666;
     padding:.5rem 0;
+}
+
+h3{
+    font-size: 1.5rem;
+    color: #111;
+    font-style: oblique;
+    text-decoration: underline;
+    text-transform: uppercase;
 }
 
 .about .row-1{
@@ -199,66 +208,32 @@ header .navbar a:hover{
 .about .row-1 .content .box-container .box{
     flex:1 1 20rem;
 }
-
 .about .row-1 .content .box-container .box span{
     color:var(--main-color);
 }
 
-.about .row-2{
-    display: flex;
-    flex-wrap: wrap;
-    gap:1.5rem;
-    align-items: center;
-}
+ol, ul{
+    position: inherit;
+    float: left;
+    margin: 0px 0px 0px 100px;
+    width: auto;
+    font-size: 12px;
+    font-family: 'Roboto', sans-serif;
+    text-align: justify;
+    border: 2px black solid;
+    border-radius: 5%;
+    padding: 60px;
+  }
 
-.about .row-2 .skills{
-    flex:1 1 40rem;
-}
-
-.about .row-2 .skills .progress{
-    padding:1rem 0;
-}
-
-.about .row-2 .skills .progress h2{
-    display: flex;
-    justify-content: space-between;
-    padding:.7rem 0;
-    font-size: 1.7rem;
-    color:#111;
-    font-weight: 400;
-}
-
-.about .row-2 .skills .progress .bar{
-    width:100%;
-    background:#ccc;
-    overflow:hidden;
-    height:1rem;
-    border-radius: 50rem;
-}
-
-.about .row-2 .skills .progress .bar span{
-    display:block;
-    height:100%;
-    background:var(--main-color);
-    border-radius: 50rem;
-}
-
-.about .row-2 .skills .progress:nth-child(1) .bar span{
-    width:100%;
-}
-
-.about .row-2 .skills .progress:nth-child(2) .bar span{
-    width:100%;
-}
-
-.about .row-2 .skills .progress:nth-child(3) .bar span{
-    width:100%;
-}
-
-.about .row-2 .skills .progress:nth-child(4) .bar span{
-    width:100%;
-}
-
+  .footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #111;
+    color: white;
+    text-align: center;
+  }
 /* #titulo{} */
 
 /* #minha_foto{} */
