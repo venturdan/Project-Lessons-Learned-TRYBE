@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
 
-:root{
+:root {
     --main-color: #fa5f49;
 }
 
-*{
+* {
     font-family: 'Roboto', sans-serif;
     margin:0; padding:0;
     box-sizing: border-box;
@@ -14,35 +14,35 @@
     line-height: 1.5;
 }
 
-html{
+html {
     font-size: 62.5%;
     overflow-x: hidden;
     scroll-behavior: smooth;
 }
 
-body{
+body {
     background: rgb(253, 251, 251);
     padding-left: 30rem;
     min-height: fit-content;
 }
 
-section{
+section {
     padding:1rem 5%;
     min-height: 100vh;
 }
 
-.heading{
+.heading {
     font-size: 4rem;
     padding-bottom: 1rem;
     color:#111;
     text-transform: uppercase;
 }
-.heading span{
+.heading span {
     color:var(--main-color);
     text-transform: uppercase;
 }
 
-.btn{
+.btn {
     display: inline-block;
     margin-top: 1rem;
     padding:.8rem 3rem;
@@ -52,12 +52,12 @@ section{
     font-size: 1.7rem;
 }
 
-.btn:hover{
+.btn:hover {
     background:#111;
     letter-spacing: .2rem;
 }
 
-header{
+header {
     position: fixed;
     top:0; left:0; bottom:0;
     background:#222;
@@ -71,31 +71,31 @@ header{
     text-align: center;
 }
 
-header .logo{
+header .logo {
     text-transform: uppercase;
     color:#fff;
     font-size: 3rem;
     font-weight: bolder;
 }
 
-header .logo span{
+header .logo span {
     text-transform: uppercase;
     color:var(--main-color);
 }
 
-header .navbar a{
+header .navbar a {
     display: block;
     font-size: 2rem;
     color:#fff;
     margin:2rem 0;
 }
 
-header .navbar a:hover{
+header .navbar a:hover {
     letter-spacing: .2rem;
     color:var(--main-color);
 }
 
-#menu-bars{
+#menu-bars {
     position: fixed;
     top:1rem; right: 1rem;
     z-index: 10000;
@@ -108,54 +108,54 @@ header .navbar a:hover{
     display: none;
 }
 
-.home{
+.home {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap:1.5rem;
 }
 
-.home .image{
+.home .image {
     flex:1 1 40rem;
 }
 
-.home .image img{
+.home .image img {
     width:100%;
 }
 
-.home .content{
+.home .content {
     flex:1 1 40rem;
 }
 
-.home .content .hi{
+.home .content .hi {
     font-size: 2rem;
     color:var(--main-color);
 }
 
-.home .content h3{
+.home .content h3 {
     font-size: 9.5rem;
     color:#111;
     text-transform: uppercase;
 }
 
-.home .content h3 span{
+.home .content h3 span {
     color:var(--main-color);
     text-transform: uppercase;
 }
 
-.home .content .info{
+.home .content .info {
     font-size: 2.5rem;
     color:#111;
     padding:.5rem 0;
 }
 
-.home .content .text{
+.home .content .text {
     font-size: 1.7rem;
     color:#666;
     padding:.5rem 0;
 }
 
-h3{
+h3 {
     font-size: 1.5rem;
     color: #111;
     font-style: oblique;
@@ -163,18 +163,19 @@ h3{
     text-transform: uppercase;
 }
 
-.about .row-1{
+.about .row-1 {
     display: flex;
     flex-wrap: wrap;
     gap:1.5rem;
     padding-bottom: 2rem;
 }
 
-.about .row-1 .image{
+.about .row-1 .image {
     flex:1 1 25rem;
 }
 
-.about .row-1 .image img{
+.about .row-1 .image img 
+{
     height: 100%;
     width:100%;
     object-fit: cover;
@@ -183,36 +184,39 @@ h3{
     box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
 }
 
-.about .row-1 .content{
+.about .row-1 .content
+{
     flex:1 1 50rem;
 }
 
-.about .row-1 .content h2{
+.about .row-1 .content h2
+{
     color:#333;
     font-size: 3.5rem;
 }
 
-.about .row-1 .content p{
+.about .row-1 .content p
+{
     color:#666;
     font-size: 1.7rem;
     padding:.5rem 0;
 }
 
-.about .row-1 .content .box-container{
+.about .row-1 .content .box-container {
     display: flex;
     flex-wrap: wrap;
     gap:1.5rem;
     padding: 0.5rem 0;
 }
 
-.about .row-1 .content .box-container .box{
+.about .row-1 .content .box-container .box {
     flex:1 1 20rem;
 }
-.about .row-1 .content .box-container .box span{
+.about .row-1 .content .box-container .box span {
     color:var(--main-color);
 }
 
-ol, ul{
+ol, ul {
     position: inherit;
     float: left;
     margin: 0px 0px 0px 100px;
@@ -245,7 +249,7 @@ ol, ul{
 /* #rodape{} */
 
 
-@media (max-width:991px){
+@media (max-width:991px) {
 
     html{
         font-size: 55%;
@@ -256,36 +260,36 @@ ol, ul{
     }
 
     #menu-bars{
-        display: initial;
+    display: initial;
     }
 
     header{
-        left:-120%;
+    left:-120%;
     }
 
     header.active{
-        left:0%;
+    left:0%;
     }
 
     .cursor-1,
     .cursor-2{
-        display: none;
+    display: none;
     }
 
 }
 
-@media (max-width:450px){
+@media (max-width:450px) {
 
     html{
-        font-size: 50%;
+    font-size: 50%;
     }
 
     header{
-        width:100%;
-    }
+    width:100%;
+  }
 
-    .experience .box-container .box{
-        padding-right: 0;
-    }
+    .experience .box-container .box {
+    padding-right: 0;
+  }
 
 }
